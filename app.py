@@ -23,6 +23,11 @@ st.set_page_config(
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "model" / "blood_group_cnn_30_epochs.keras"
 CLASS_PATH = BASE_DIR / "model" / "class_names.json"
+
+st.write("App directory:", BASE_DIR)
+st.write("Class file path:", CLASS_PATH)
+st.write("Class file exists:", CLASS_PATH.exists())
+
 ASSET_DIR = BASE_DIR / "assets"
 
 # =====================================================
