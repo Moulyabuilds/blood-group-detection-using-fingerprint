@@ -8,7 +8,7 @@ from PIL import Image
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
-    page_title="FPrint AI",
+    page_title="BioPrint",
     page_icon="🔬",
     layout="wide"
 )
@@ -78,7 +78,7 @@ def load_classes():
     return data
 
 # ---------------- SIDEBAR ----------------
-st.sidebar.title("🔬 FPrint AI")
+st.sidebar.title("🔬 BioPrint")
 st.sidebar.caption("Fingerprint Classification System")
 
 page = st.sidebar.radio(
@@ -94,7 +94,7 @@ if page == "Home":
 
     st.markdown("""
     <div class="hero">
-        <h1>FPrint AI 🔬</h1>
+        <h1>BioPrint 🔬</h1>
         <p>Exploring fingerprint pattern classification using
         Convolutional Neural Networks.</p>
     </div>
@@ -217,7 +217,7 @@ elif page == "Fingerprint Analysis":
 # ---------------- ABOUT PROJECT ----------------
 elif page == "About Project":
 
-    st.title("About FPrint AI")
+    st.title("About BioPrint")
 
     st.write("""
     **Project:** Blood group detection using fingerprint
@@ -243,4 +243,4 @@ elif page == "About Project":
 
 # ---------------- FOOTER ----------------
 st.markdown("---")
-st.caption("FPrint AI | Academic Mini Project | Experimental CNN Classification")
+st.caption("BioPrint | Academic Mini Project | Experimental CNN Classification")
