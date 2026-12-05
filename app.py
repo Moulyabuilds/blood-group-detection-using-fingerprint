@@ -326,11 +326,17 @@ elif page == "Fingerprint Analysis":
                     unsafe_allow_html=True
                 )
 
-                st.markdown("### Class-wise Prediction Scores")
+                st.markdown("### Top 3 Matching Dataset Classes")
+
+                top_scores = sorted(
+                    zip(class_names, result["scores"]),
+                    key=lambda item: item[1],
+                    reverse=True
+                )[:3]
 
                 score_table = {
-                    "Dataset Class": class_names,
-                    "Score (%)": result["scores"]
+                    "Dataset Class": [item[0] for item in top_scores],
+                    "Model Score (%)": [item[1] for item in top_scores]
                 }
 
                 st.dataframe(
@@ -341,12 +347,9 @@ elif page == "Fingerprint Analysis":
 
                 st.bar_chart(
                     {
-                        "Prediction score (%)": {
+                        "Model Score (%)": {
                             name: float(score)
-                            for name, score in zip(
-                                class_names,
-                                result["scores"]
-                            )
+                            for name, score in top_scores
                         }
                     }
                 )
