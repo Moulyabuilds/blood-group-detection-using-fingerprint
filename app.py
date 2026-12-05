@@ -356,6 +356,8 @@ elif page == "Fingerprint Analysis":
                     "It cannot determine or confirm a person's actual blood "
                     "group. Laboratory blood testing is required."
                 )
+        except Exception as e:
+            st.error(f"Fingerprint analysis failed: {e}")
 
     else:
         st.info("Upload a fingerprint image to begin.")
