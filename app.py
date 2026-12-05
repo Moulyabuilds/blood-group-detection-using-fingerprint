@@ -345,15 +345,6 @@ elif page == "Fingerprint Analysis":
                     hide_index=True
                 )
 
-                st.bar_chart(
-                    {
-                        "Model Score (%)": {
-                            name: float(score)
-                            for name, score in top_scores
-                        }
-                    }
-                )
-
                 st.warning(
                     "This is an experimental dataset classification result. "
                     "It cannot determine or confirm a person's actual blood "
