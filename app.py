@@ -265,6 +265,8 @@ elif page == "Fingerprint Analysis":
                     model = load_model()
                     class_names = load_class_names()
 
+                    st.write("Loaded classes:", class_names)
+                    
                     input_shape = model.input_shape
                     height = input_shape[1] or 128
                     width = input_shape[2] or 128
