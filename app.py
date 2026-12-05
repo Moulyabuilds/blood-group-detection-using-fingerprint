@@ -326,7 +326,7 @@ elif page == "Fingerprint Analysis":
                     unsafe_allow_html=True
                 )
 
-                st.markdown("### Top 3 Matching Dataset Classes")
+                st.markdown("### prediction scores")
 
                 top_scores = sorted(
                     zip(class_names, result["scores"]),
