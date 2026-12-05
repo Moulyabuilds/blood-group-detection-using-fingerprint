@@ -24,6 +24,10 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "model" / "blood_group_cnn_30_epochs.keras"
 CLASS_PATH = BASE_DIR / "model" / "class_names.json"
 
+st.write("App directory:", BASE_DIR)
+st.write("Class file path:", CLASS_PATH)
+st.write("Class file exists:", CLASS_PATH.exists())
+
 st.write("Root files:", [p.name for p in BASE_DIR.iterdir()])
 st.write("Model folder exists:", (BASE_DIR / "model").is_dir())
 
@@ -31,10 +35,6 @@ if (BASE_DIR / "model").exists():
     st.write("Model folder files:", [
         p.name for p in (BASE_DIR / "model").iterdir()
     ])
-
-st.write("App directory:", BASE_DIR)
-st.write("Class file path:", CLASS_PATH)
-st.write("Class file exists:", CLASS_PATH.exists())
 
 ASSET_DIR = BASE_DIR / "assets"
 
