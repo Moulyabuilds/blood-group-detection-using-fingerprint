@@ -20,7 +20,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "model" / "blood_group_cnn_30_epochs.keras"
 CLASS_PATH = BASE_DIR / "model" / "class_names.json"
 ASSET_DIR = BASE_DIR / "assets"
